@@ -1,9 +1,9 @@
 {
-  "versionCode": 2100,
-  "versionName": "0.21.0",
-  "apkUrl": "https://github.com/follettorobotics/smoothie-distribution/releases/download/v0.21.0/app-release.apk",
-  "sha256": "01d4d03c468b78a0860faca705d8e906de66476d5ab76adab4323f2da499ff6c",
+  "versionCode": 2200,
+  "versionName": "0.22.0",
+  "apkUrl": "https://github.com/follettorobotics/smoothie-distribution/releases/download/v0.22.0/app-release.apk",
+  "sha256": "5a4aa293c328fc4ef94bead78a2fcab79bfd2ca88ac11bfd5bd3c7eeb1931912",
   "minVersionCode": 1,
-  "releaseNotes": "문 열기 QR과 주문 기록 삭제 기능이 추가되었습니다.\n\n- 문 열기 QR 추가: 문 열기 QR을 스캔하고 점주, 관리자 또는 기술자 비밀번호를 입력하면 문이 열립니다\n- 기기가 동작 중일 때는 문이 열리지 않으며, 화면에 그 이유를 안내합니다\n- 문 열기 QR 기능은 기술자 설정에서 켜고 끌 수 있습니다 (기본: 켜짐)\n- 주문 기록 삭제 추가: 기술자 설정에서 모든 주문 기록을 지울 수 있습니다\n- 전원을 켠 직후 화면 반응이 개선되었습니다\n- 바코드 스캐너를 다시 연결해도 화면이 다시 시작되지 않습니다\n- 앱 화면이 멈추는 경우 진단 기록이 자동으로 남고 전송됩니다",
-  "releasedAt": "2026-10-14T07:59:48Z"
+  "releaseNotes": "구형 UI에서도 바코드 스캔 없이 주문을 시작할 수 있고, USB 내보내기 문제가 수정되었습니다.\n\n- 구형 UI에서도 '바코드 스캔 건너뛰기'가 동작합니다. 켜면 대기 화면 아래쪽에 시작 버튼이 나오고, 누르면 선택한 기본 제품을 만듭니다\n- 바코드 스캔 주문은 이전과 같이 그대로 사용할 수 있습니다\n- 구형 UI를 쓰면서 바코드로만 주문받는 매장은 설정의 '기본 제품'에서 이 기능이 꺼져 있는지 확인해 주세요\n- 레시피와 로그를 USB로 내보낼 때 파일이 0바이트로 저장될 수 있던 문제를 수정했습니다\n- 비밀번호 입력 화면에서 숫자 키와 지우기 키를 누르면 키 소리가 납니다",
+  "releasedAt": "2026-12-16T00:19:55Z"
 }

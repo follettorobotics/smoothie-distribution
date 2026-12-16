@@ -1,6 +1,15 @@
 {
   "releases": [
     {
+      "versionName": "0.22.0",
+      "versionCode": 2200,
+      "releasedAt": "2026-12-16T00:19:55Z",
+      "notes": {
+        "ko": "구형 UI에서도 바코드 스캔 없이 주문을 시작할 수 있고, USB 내보내기 문제가 수정되었습니다.\n\n- 구형 UI에서도 '바코드 스캔 건너뛰기'가 동작합니다. 켜면 대기 화면 아래쪽에 시작 버튼이 나오고, 누르면 선택한 기본 제품을 만듭니다\n- 바코드 스캔 주문은 이전과 같이 그대로 사용할 수 있습니다\n- 구형 UI를 쓰면서 바코드로만 주문받는 매장은 설정의 '기본 제품'에서 이 기능이 꺼져 있는지 확인해 주세요\n- 레시피와 로그를 USB로 내보낼 때 파일이 0바이트로 저장될 수 있던 문제를 수정했습니다\n- 비밀번호 입력 화면에서 숫자 키와 지우기 키를 누르면 키 소리가 납니다",
+        "en": "Orders can now start without a barcode scan in the Legacy UI, and a USB export problem is fixed.\n\n- 'Skip barcode scan' now works in the Legacy UI too. When it is on, a start button appears at the bottom of the idle screen and makes the selected default product\n- Barcode orders still work as before\n- Stores using the Legacy UI that only take barcode orders should check that this is off under 'Default Product' in settings\n- Fixed recipe and log files sometimes being saved as 0 bytes when exported to USB\n- The password keypad now plays a key sound when you tap a number or the delete key"
+      }
+    },
+    {
       "versionName": "0.21.0",
       "versionCode": 2100,
       "releasedAt": "2026-10-14T07:59:48Z",
