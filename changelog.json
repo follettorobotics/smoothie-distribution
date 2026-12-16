@@ -1,6 +1,15 @@
 {
   "releases": [
     {
+      "versionName": "0.22.1",
+      "versionCode": 2201,
+      "releasedAt": "2026-12-16T01:15:43Z",
+      "notes": {
+        "ko": "구형 UI의 '바코드 스캔 건너뛰기'가 기본으로 꺼진 상태로 바뀝니다.\n\n- 구형 UI를 쓰는 기기는 업데이트 후에도 대기 화면이 이전과 같이 바코드 스캔 안내로 표시됩니다\n- 시작 버튼을 쓰려면 설정의 '기본 제품'에서 '바코드 스캔 건너뛰기'를 켜 주세요",
+        "en": "'Skip barcode scan' is now off by default in the Legacy UI.\n\n- Machines using the Legacy UI keep showing the barcode scan prompt on the idle screen after updating\n- To use the start button, turn on 'Skip barcode scan' under 'Default Product' in settings"
+      }
+    },
+    {
       "versionName": "0.22.0",
       "versionCode": 2200,
       "releasedAt": "2026-12-16T00:19:55Z",

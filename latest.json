@@ -1,9 +1,9 @@
 {
-  "versionCode": 2200,
-  "versionName": "0.22.0",
-  "apkUrl": "https://github.com/follettorobotics/smoothie-distribution/releases/download/v0.22.0/app-release.apk",
-  "sha256": "5a4aa293c328fc4ef94bead78a2fcab79bfd2ca88ac11bfd5bd3c7eeb1931912",
+  "versionCode": 2201,
+  "versionName": "0.22.1",
+  "apkUrl": "https://github.com/follettorobotics/smoothie-distribution/releases/download/v0.22.1/app-release.apk",
+  "sha256": "852010d7203ff6f954002642010c01875e16cdaaf712c5c370292fe4c3de7fb1",
   "minVersionCode": 1,
-  "releaseNotes": "구형 UI에서도 바코드 스캔 없이 주문을 시작할 수 있고, USB 내보내기 문제가 수정되었습니다.\n\n- 구형 UI에서도 '바코드 스캔 건너뛰기'가 동작합니다. 켜면 대기 화면 아래쪽에 시작 버튼이 나오고, 누르면 선택한 기본 제품을 만듭니다\n- 바코드 스캔 주문은 이전과 같이 그대로 사용할 수 있습니다\n- 구형 UI를 쓰면서 바코드로만 주문받는 매장은 설정의 '기본 제품'에서 이 기능이 꺼져 있는지 확인해 주세요\n- 레시피와 로그를 USB로 내보낼 때 파일이 0바이트로 저장될 수 있던 문제를 수정했습니다\n- 비밀번호 입력 화면에서 숫자 키와 지우기 키를 누르면 키 소리가 납니다",
-  "releasedAt": "2026-12-16T00:19:55Z"
+  "releaseNotes": "구형 UI의 '바코드 스캔 건너뛰기'가 기본으로 꺼진 상태로 바뀝니다.\n\n- 구형 UI를 쓰는 기기는 업데이트 후에도 대기 화면이 이전과 같이 바코드 스캔 안내로 표시됩니다\n- 시작 버튼을 쓰려면 설정의 '기본 제품'에서 '바코드 스캔 건너뛰기'를 켜 주세요",
+  "releasedAt": "2026-12-16T01:15:43Z"
 }
