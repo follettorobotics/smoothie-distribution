@@ -1,6 +1,15 @@
 {
   "releases": [
     {
+      "versionName": "0.22.2",
+      "versionCode": 2202,
+      "releasedAt": "2026-12-21T06:55:27Z",
+      "notes": {
+        "ko": "점주 설정의 돔 세척 버튼이 하부레일을 움직이지 않고 돔만 내리도록 바뀌었습니다.\n\n- '①돔 세척 위치'를 누르면 하부레일은 움직이지 않고 돔만 세척 위치로 내려갑니다\n- 하부레일이 정위치에 있지 않으면 확인 창이 뜹니다. 거치대를 뺀 뒤 '하부레일 정위치'를 먼저 누르거나 '그래도 내리기'로 진행할 수 있습니다\n- 버튼 이름이 '①돔 세척 위치', '②돔 정위치'로 바뀌었습니다",
+        "en": "The dome-wash button in Manager Settings now lowers the dome without moving the rail.\n\n- '① Dome wash position' lowers only the dome; the rail stays where it is\n- If the rail is not at standby, a confirmation appears: take the holder out and press 'X-axis standby' first, or choose 'Lower anyway'\n- The buttons are renamed '① Dome wash position' and '② Dome home position'"
+      }
+    },
+    {
       "versionName": "0.22.1",
       "versionCode": 2201,
       "releasedAt": "2026-12-16T01:15:43Z",
