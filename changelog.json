@@ -1,6 +1,15 @@
 {
   "releases": [
     {
+      "versionName": "0.22.3",
+      "versionCode": 2203,
+      "releasedAt": "2026-12-22T06:58:26Z",
+      "notes": {
+        "ko": "점주 설정의 돔 세척 버튼 이름이 바뀌었습니다.\n\n- '①돔 세척 위치'는 '1. 돔 세척 위치'로, '②돔 정위치'는 '2. 돔 정위치'로 표시됩니다\n- '1. 돔 세척 위치'를 누르면 하부레일은 움직이지 않고 돔만 내려갑니다 (0.22.2부터)",
+        "en": "The dome-wash buttons in Manager Settings have new names.\n\n- '① Dome wash position' is now '1. Dome wash position', and '② Dome home position' is now '2. Dome home position'\n- '1. Dome wash position' lowers only the dome; the rail stays where it is (since 0.22.2)"
+      }
+    },
+    {
       "versionName": "0.22.2",
       "versionCode": 2202,
       "releasedAt": "2026-12-21T06:55:27Z",
